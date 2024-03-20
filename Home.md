@@ -12,7 +12,7 @@ Welcome to the installation guide for Python (optional), Conda, and PyCharm. Thi
    - [Windows](https://github.com/marios2019/CS607-Visual-Computing-Spring-2023-2024/wiki/Conda-Installation#windows)
    - [macOS](https://github.com/marios2019/CS607-Visual-Computing-Spring-2023-2024/wiki/Conda-Installation#macos)
    - [Linux](https://github.com/marios2019/CS607-Visual-Computing-Spring-2023-2024/wiki/Conda-Installation#linux)
-3. [Conda Environment](https://github.com/marios2019/CS607-Visual-Computing-Spring-2023-2024/wiki/Conda-Environmentc)
+3. [Conda Environment](https://github.com/marios2019/CS607-Visual-Computing-Spring-2023-2024/wiki/Conda-Environment)
 4. [PyCharm Installation](https://github.com/marios2019/CS607-Visual-Computing-Spring-2023-2024/wiki/PyCharm-Installation)
    - [Windows](https://github.com/marios2019/CS607-Visual-Computing-Spring-2023-2024/wiki/PyCharm-Installation#windows)
    - [macOS](https://github.com/marios2019/CS607-Visual-Computing-Spring-2023-2024/wiki/PyCharm-Installation#macos)
