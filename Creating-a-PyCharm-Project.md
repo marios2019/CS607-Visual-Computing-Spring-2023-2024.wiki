@@ -23,7 +23,7 @@ Follow these steps to create a new PyCharm project for your CS607 Visual Computi
    - Click the "Create" button to create your project.
 
 8. **Verify:**
-   - Download the following images
+   - Download the following images manually or use the following code snippet that will download them automatically.
 
 building_right.jpg
 
@@ -36,15 +36,28 @@ building_left.jpg
    - Run the following piece of code in order to verify that the newly created project is using the correct Python interpreter:
 
 ```bash
+import os
 import numpy as np
 import cv2
 from matplotlib import pyplot as plt
+import urllib.request
 
 
 def main():
+    img1_name = "building_left.jpg"
+    img2_name = "building_right.jpg"
+
+    # Download images
+    if not os.path.isfile(img1_name) or not os.path.isfile(img2_name):
+        base_url = "https://github.com/marios2019/MAI644-Computer-Vision-Fall-2023-2024/assets/17276744/"
+        img1_url = os.path.join(base_url, "77256f2b-00b4-48b0-9532-5121c4b495b7")
+        img2_url = os.path.join(base_url, "07d63b46-ae55-4ccc-9d84-6d74bfdc1674")
+        urllib.request.urlretrieve(img1_url, img1_name)
+        urllib.request.urlretrieve(img2_url, img2_name)
+
     # Load images
-    img1 = cv2.imread('building_left.jpg', cv2.IMREAD_UNCHANGED)
-    img2 = cv2.imread('building_right.jpg', cv2.IMREAD_UNCHANGED)
+    img1 = cv2.imread(img1_name, cv2.IMREAD_UNCHANGED)
+    img2 = cv2.imread(img2_name, cv2.IMREAD_UNCHANGED)
 
     # Convert to gray scale
     img1GRAY = cv2.cvtColor(img1, cv2.COLOR_BGR2GRAY)
